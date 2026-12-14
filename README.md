@@ -1,4 +1,4 @@
-# Tubes Struktur Data – Topik 5: Distribusi Paket Kurir (C++)
+# Tubes Strukdat Untuk TOpik 5
 
 Program konsol C++ untuk perusahaan logistik yang menugaskan paket ke kurir.
 Memakai dua struktur data wajib: **Multi Linked List model MLL-00** (Kurir–Paket)
